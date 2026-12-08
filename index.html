@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FOC Online Quiz | Chapters 1–4</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="brand">FOC <span>ONLINE QUIZ</span></div><p>Fundamentals of Computer · Chapters 1–4</p></header>
+<main>
+<section id="home" class="panel">
+  <p class="eyebrow">PRACTICE • LEARN • IMPROVE</p>
+  <h1>Test your computer knowledge</h1>
+  <p class="somali">Dooro chapter-ka aad rabto, ka jawaab su'aalaha, kadibna eeg score-kaaga.</p>
+  <div class="controls">
+    <label for="studentName">Your name</label>
+    <input id="studentName" type="text" maxlength="40" placeholder="Enter your name" autocomplete="name" required>
+    <label for="chapter">Choose a chapter</label>
+    <select id="chapter"></select>
+    <label for="kind">Question type</label>
+    <select id="kind"><option value="all">All questions</option><option value="mcq">Multiple choice</option><option value="tf">True / False</option></select>
+    <label for="count">Number of questions</label>
+    <select id="count"><option>10</option><option>20</option><option value="all">All available</option></select>
+    <button id="start">Start quiz</button>
+  </div>
+  <div class="note">Waxaa ku jira 4 chapters, MCQ iyo True/False. Su'aalaha waxay ku salaysan yihiin review PDF-ka aad soo dirtay.</div>
+</section>
+<section id="quiz" class="panel hidden">
+  <div class="quiztop"><span id="chapterName"></span><span id="progress"></span></div>
+  <div class="bar"><div id="barFill"></div></div>
+  <div class="qtype" id="qtype"></div>
+  <h2 id="question"></h2>
+  <div id="answers"></div>
+  <div id="feedback" class="feedback hidden"></div>
+  <div class="actions"><button id="next" disabled>Next question →</button></div>
+</section>
+<section id="result" class="panel hidden">
+  <p class="eyebrow">QUIZ COMPLETED</p><h1 id="resultHeading">Your result</h1>
+  <p id="participantName" class="participant"></p>
+  <div class="score" id="score"></div><p id="resultText"></p>
+  <div class="actions"><button id="review">Review answers</button><button class="secondary" id="again">Try again</button></div>
+  <div id="reviewList"></div>
+</section>
+</main>
+<footer>Made for FOC revision · Chapters 1–4</footer>
+<script src="questions.js"></script><script src="app.js"></script>
+</body></html>
